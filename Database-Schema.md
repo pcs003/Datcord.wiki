@@ -16,7 +16,9 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
+
 ---
+
 
 ## `servers`
 
@@ -30,6 +32,10 @@
 
 * index on `owner_id`
 * `owner_id` references `users`
+
+
+---
+
 
 ## `server_members`
 
@@ -46,3 +52,59 @@
 * 'member_id` references `users`
 * `server_id` references `servers`
 
+
+---
+
+
+## `channels`
+
+|column name|data type|details|
+|-----------|---------|-------|
+|`id`|integer|not null, primary key|
+|`name`|string|not null|
+|`server_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* index on `server_id`
+* `server_id` references `servers`
+
+
+---
+
+
+## `channel_messages`
+
+|column name|data type|details|
+|-----------|---------|-------|
+|`id`|integer|not null, primary key|
+|`body`|text|not null|
+|`author_id`|integer|not null, indexed, foreign key|
+|`channel_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* index on `author_id`
+* index on `channel_id`
+* `author_id` references `users`
+* `channel_id` references `channels`
+
+
+---
+
+
+## `private_messages`
+
+|column name|data type|details|
+|-----------|---------|-------|
+|`id`|integer|not null, primary key|
+|`body`|text|not null|
+|`sender_id`|integer|not null, indexed, foreign key|
+|`recipient_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* index on `sender_id`
+* index on `recipient_id`
+* `sender_id` references `users`
+* `recipient_id` references `users`

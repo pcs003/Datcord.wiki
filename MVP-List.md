@@ -17,10 +17,19 @@ DatCord, an instant messaging and digital distribution platform designed for cre
 * Logged in users can delete servers they created
 
 # 5. Channel CRUD (03/--/2021)
+* Logged in users can see channels of server they are in
+* Logged in users can create/edit/delete channels of servers they made
 
 # 6. Live Chat (03/--/2021)
+* Logged in users can send messages in channels of whose server they are members
+* Logged in users can edit/delete messages they sent
+* New messages will appear in channel chat to all users in that channel without having to reload
 
 # 7. Direct Messaging via Private Servers (03/--/2021)
+* Logged in users can send direct messages to other users
+* Logged in users can view direct messages from other users
+* Logged in users can edit/delete their messages
+* New messages will appear in private chat for both users without having to reload
 
 
 

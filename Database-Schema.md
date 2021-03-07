@@ -1,6 +1,8 @@
 # Postgres Database Schema
 
-## users
+---------------------------------------
+
+## `users`
 
 |column name|data type|details|
 |-----------|---------|-------|
@@ -16,15 +18,31 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-## servers
+## `servers`
 
 |column name|data type|details|
 |-----------|---------|-------|
-|id|integer|not null, primary key|
-|name|string|not null, indexed|
-|owner_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`name`|string|not null, indexed|
+|`owner_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* index on owner_id
-* owner_id references users
+* index on `owner_id`
+* `owner_id` references `users`
+
+## `server_members`
+
+|column name|data type|details|
+|-----------|---------|-------|
+|`id`|integer|not null, primary key|
+|`member_id`|integer|not null, indexed, foreign key|
+|`server_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* index on `member_id`
+* index on `server_id`
+* 'member_id` references `users`
+* `server_id` references `servers`
+

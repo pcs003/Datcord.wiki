@@ -1,2 +1,36 @@
-* f
-    * f
+* `/`
+    * `Splash`
+* `/login`
+    * `SessionForm
+* `/signup
+    * `SessionForm`
+* `/servers`
+    * `ServerIndex`
+* `/servers/:serverId`
+    * `ServerComponent`
+    * `ChannelComponent`
+        * `/servers/:serverId/channels/:channelId`
+        * `ChannelItem`
+            * `/servers/:serverId/channels/:channelId/messages`
+                * `ChannelMessages`
+                * `/servers/:serverId/channels/:channelId/messages/new`
+                    * `ChannelMessageForm`
+                * `/servers/:serverId/channels/:channelId/messages/edit`
+                    * `ChannelMessageForm`
+        * `/servers/:serverId/channels/new`
+            * `ChannelForm`
+        * `/servers/:serverId/channels/edit`
+            * `ChannelForm`
+* `/servers/new`
+    * `ServerForm`
+* `/servers/edit`
+    * `ServerForm`
+* `/privateMessages`
+    * `PrivateMessagesComponent`
+    * `/privateMessages/:messageId`
+        * `PrivateMessageItem`
+    * `/privateMessages/new`
+        * `PrivateMessageForm`
+    * `/privateMessages/edit`
+        * `PrivateMessageForm`
+

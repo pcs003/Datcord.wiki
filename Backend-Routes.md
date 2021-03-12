@@ -1,6 +1,6 @@
 # HTML
 * `GET /StaticPagesController#root`
-#API Endpoints
+# API Endpoints
 ## `users`
 * `GET /api/users/:id`
     * `returns the profile of the user with the specified id`

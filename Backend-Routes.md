@@ -6,7 +6,7 @@
     * `returns the profile of the user with the specified id`
 * `POST /api/users`
     * `sign up`
-## `session
+## `session`
 * `POST `/api/session`
     * `login`
 * `DELETE /api/session`

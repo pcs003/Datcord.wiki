@@ -1,7 +1,7 @@
 * `/`
     * `Splash`
 * `/login`
-    * `SessionForm
+    * `SessionForm`
 * `/signup
     * `SessionForm`
 * `/servers`

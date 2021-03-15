@@ -16,6 +16,11 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
+* has_many `owned_servers`
+* has_many `server_memberships`
+* has_many `channel_messages`
+* has_many `private messages`
+
 
 ---
 
@@ -32,6 +37,10 @@
 
 * index on `owner_id`
 * `owner_id` references `users`
+
+* belongs_to `user`
+* has_many `channels`
+* has_many `members`
 
 
 ---
@@ -52,6 +61,9 @@
 * 'member_id` references `users`
 * `server_id` references `servers`
 
+* belongs_to `server`
+* belongs_to `user`
+
 
 ---
 
@@ -68,6 +80,9 @@
 
 * index on `server_id`
 * `server_id` references `servers`
+
+* belongs_to `server`
+* has_many `messages`
 
 
 ---
@@ -89,6 +104,9 @@
 * `author_id` references `users`
 * `channel_id` references `channels`
 
+* belongs_to `channel`
+* belongs_to `user`
+
 
 ---
 
@@ -108,3 +126,6 @@
 * index on `recipient_id`
 * `sender_id` references `users`
 * `recipient_id` references `users`
+
+* belongs_to `sender`
+* has_one `recipient`

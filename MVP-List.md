@@ -31,7 +31,7 @@ DatCord, an instant messaging and digital distribution platform designed for cre
 
 ## 7. A production README (03/--/2021)
 
-## 8. Bonus: Utilize AWS to Upload Images
+## 8. Bonus: Utilize AWS to Upload Images (03/--/2021)
 
 
 

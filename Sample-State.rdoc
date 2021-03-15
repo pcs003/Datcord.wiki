@@ -4,19 +4,29 @@
       1: {
         id: 1,
         username: "Shawn Spencer",
-        img_url: "https://onlinepicstorage.com/pineapple.jpg"
+        img_url: "https://onlinepicstorage.com/pineapple.jpg",
+        owned_servers: [1],
+        server_memberships: [1],
+        channel_messages: [1,2],
+        private_messages: [1]
       },
       2: {
         id: 2,
         username: "Burton Guster",
-        img_url: "https://onlinepicstorage.com/blueberry.jpg"
+        img_url: "https://onlinepicstorage.com/blueberry.jpg",
+        owned_servers: [],
+        server_memberships: [1],
+        channel_messages: [],
+        private_messages: [2]
       }
     },
     servers: {
       1: {
         id: 1,
         name: "Fake Psych Characters",
-        owner_id: 1
+        owner_id: 1,
+        channels: [1,2],
+        members: [1,2]
       }
     },
     serverMembers: {
@@ -35,12 +45,14 @@
       1: {
         id: 1,
         name: "psychic detective gigs",
-        server_id: 1
+        server_id: 1,
+        messages: [1]
       },
       2: {
         id: 2,
         name: "messing with lassie",
-        server_id: 1
+        server_id: 1,
+        messages: [2]
       }
     }.
     channelMessages: {

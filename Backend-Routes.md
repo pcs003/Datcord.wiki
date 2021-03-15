@@ -42,3 +42,12 @@
     * `update existing message with the specified id`
 * `DELETE /api/channels/:channel_id/messages/:id`
     * `delete the message with the specified id`
+## `privateMessages`
+* `GET /api/users/:user_id/private_messages`
+    * `returns all private messages of the specified user`
+* `POST /api/users/:user_id/private_messages`
+    * `create new private message`
+* `PATCH /api/users/:user_id/private_messages/:id`
+    * `update existing private message with the specified id`
+* `DELETE /api/users/:user_id/private_messages/:id`
+    * `delete the private message with the specified id`

@@ -7,7 +7,7 @@ DatCord, an instant messaging and digital distribution platform designed for cre
 * Users can sign in with a demo account to try the site
 * Users cannot use certain features without logging in (creating servers, creating channels, sending messages, etc.)
 
-## 3. Server CRUD (03/--/2021)
+## 3. Server CRUD (03/23/2021)
 * Logged in users can see servers they are a part of
 * Logged in users can join more servers
 * Logged in users can create new servers
